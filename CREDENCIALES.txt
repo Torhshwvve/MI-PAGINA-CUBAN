@@ -1,0 +1,144 @@
+═══════════════════════════════════════════════════════════════════
+    ⚡ CUBAN HACKS - SISTEMA DE GESTIÓN DE USUARIOS ⚡
+═══════════════════════════════════════════════════════════════════
+
+🔐 CREDENCIALES DE ACCESO
+═══════════════════════════════════════════════════════════════════
+
+┌────────────────────────────────────────────────────────────────┐
+│  👑 ADMINISTRADOR                                              │
+├────────────────────────────────────────────────────────────────┤
+│  Usuario:     admin                                            │
+│  Contraseña:  CubanHacks2024!                                  │
+│  Acceso:      Panel completo de administración                 │
+└────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────┐
+│  👤 USUARIO DEMO                                               │
+├────────────────────────────────────────────────────────────────┤
+│  Usuario:     demo                                             │
+│  Contraseña:  Demo2024!                                        │
+│  Acceso:      Panel de usuario básico                          │
+└────────────────────────────────────────────────────────────────┘
+
+
+🚀 INSTALACIÓN RÁPIDA
+═══════════════════════════════════════════════════════════════════
+
+1. CONFIGURAR ARCHIVOS
+   cd cubanhacks-gestion
+   cp config/database.example.php config/database.php
+   cp config/site_config.example.php config/site_config.php
+
+2. EDITAR CREDENCIALES BD
+   Abrir config/database.php y cambiar:
+   - DB_USER
+   - DB_PASS
+
+3. CONFIGURAR URLs
+   Abrir config/site_config.php y cambiar:
+   - SISTEMA_URL
+
+4. EJECUTAR INSTALADOR
+   http://tu-dominio.com/install.php
+
+5. ELIMINAR INSTALADOR
+   rm install.php
+
+
+📦 PARA GITHUB
+═══════════════════════════════════════════════════════════════════
+
+ANTES DE HACER COMMIT, ASEGÚRATE:
+
+✅ .gitignore está configurado
+✅ database.example.php existe (SÍ incluir)
+✅ site_config.example.php existe (SÍ incluir)
+✅ database.php NO está en el repo (NO incluir)
+✅ site_config.php NO está en el repo (NO incluir)
+
+COMANDOS:
+
+git init
+git add .
+git commit -m "🚀 Initial commit - Cuban Hacks Gestión"
+git remote add origin https://github.com/TU-USUARIO/cubanhacks-gestion.git
+git branch -M main
+git push -u origin main
+
+
+🔗 INTEGRACIÓN CON CUBAN HACKS
+═══════════════════════════════════════════════════════════════════
+
+Este sistema está COMPLETAMENTE INTEGRADO con cubanhacks.com:
+
+✅ Navbar vinculado a todas las páginas principales
+✅ Footer consistente con el sitio principal
+✅ Diseño gaming/cyberpunk idéntico
+✅ Enlaces a productos, tutoriales, rankings, etc.
+
+UBICACIONES RECOMENDADAS:
+
+Opción 1 (Subdominio):
+   https://gestion.cubanhacks.com
+
+Opción 2 (Subdirectorio):
+   https://cubanhacks.com/gestion
+
+
+⚠️ IMPORTANTE - LEER
+═══════════════════════════════════════════════════════════════════
+
+1. CAMBIAR CONTRASEÑAS
+   ¡Cambia las contraseñas de admin y demo inmediatamente!
+
+2. ARCHIVOS SENSIBLES
+   NUNCA subas a GitHub:
+   - config/database.php
+   - config/site_config.php
+   - Cualquier archivo con contraseñas reales
+
+3. ARCHIVOS DE EJEMPLO
+   SÍ subir a GitHub:
+   - config/database.example.php
+   - config/site_config.example.php
+
+4. SEGURIDAD
+   - El sistema usa bcrypt para passwords
+   - Sesiones con tokens seguros
+   - Protección contra SQL injection
+   - Sanitización de datos
+
+
+📚 DOCUMENTACIÓN
+═══════════════════════════════════════════════════════════════════
+
+- README.md               → Documentación completa
+- INSTRUCCIONES_GITHUB.md → Guía para subir a GitHub
+- database.sql            → Script de base de datos
+
+
+🎨 CARACTERÍSTICAS
+═══════════════════════════════════════════════════════════════════
+
+✅ Sistema de autenticación completo
+✅ Gestión de usuarios y roles
+✅ Sistema de transacciones (depósito/retiro/compra/ajuste)
+✅ Panel de administración
+✅ Panel de usuario
+✅ Logs de actividad
+✅ Estadísticas en tiempo real
+✅ Diseño responsive
+✅ Integración con sitio principal
+
+
+📞 SOPORTE
+═══════════════════════════════════════════════════════════════════
+
+WhatsApp: https://wa.me/584128975265
+Sitio: https://cubanhacks.com
+
+
+═══════════════════════════════════════════════════════════════════
+        © 2026 Cuban Hacks - Ultimate Gaming Edition
+═══════════════════════════════════════════════════════════════════
